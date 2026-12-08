@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -701209,6 +701209,20 @@
         "observability"
       ],
       "pushedAt": "2026-11-16"
+    },
+    {
+      "name": "echostudio-skills",
+      "repo": "printf200/echostudio-skills",
+      "description": "EchoStudio skill bundle registering Douyin viral playbook/BGM/tutorial and AI novel studio skills on ctx.skills via Open API.",
+      "category": "bundle",
+      "tags": [
+        "capabilities",
+        "knowledge"
+      ],
+      "added": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "unverified"
     }
   ]
 }
